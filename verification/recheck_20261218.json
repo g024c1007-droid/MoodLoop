@@ -1,0 +1,26 @@
+{
+  "date": "2026-12-18",
+  "data": "Bundled synthetic demo data (same 300 records)",
+  "records": 300,
+  "random_forest": {
+    "accuracy": 0.9,
+    "precision": 0.5,
+    "recall": 0.16666666666666666,
+    "f1": 0.25,
+    "roc_auc": 0.6851851851851853
+  },
+  "confusion": [[53, 1], [5, 1]],
+  "kmeans": {"clusters": 3, "silhouette": 0.11181909593893531},
+  "python": "3.12.16 (Linux)",
+  "versions": {
+    "streamlit": "1.68.0",
+    "pandas": "2.2.3",
+    "numpy": "2.3.5",
+    "scikit-learn": "1.8.0",
+    "matplotlib": "3.10.8",
+    "joblib": "1.5.3",
+    "pytest": "9.2.0"
+  },
+  "test_results": {"passed": 15, "failed": 0, "warnings": 2},
+  "note": "Tests and evaluation executed by ChatGPT. The Streamlit test was adjusted to use an absolute app.py path for compatibility. Differences in package versions may affect ML results."
+}

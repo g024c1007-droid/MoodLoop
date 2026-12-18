@@ -1,0 +1,42 @@
+{
+  "date": "2026-10-01",
+  "data": "data/demo_mood_records.csv (existing synthetic data; generation comparison passed)",
+  "records": 300,
+  "random_forest": {
+    "accuracy": 0.8333333333333334,
+    "precision": 0.25,
+    "recall": 0.3333333333333333,
+    "f1": 0.2857142857142857,
+    "roc_auc": 0.675925925925926
+  },
+  "confusion": [
+    [
+      48,
+      6
+    ],
+    [
+      4,
+      2
+    ]
+  ],
+  "class_counts": {
+    "0": 270,
+    "1": 30
+  },
+  "train_count": 240,
+  "test_count": 60,
+  "kmeans": {
+    "clusters": 3,
+    "silhouette": 0.11181909593893531
+  },
+  "python": "3.12.14 (main, Aug 25 2026, 14:01:42) [MSC v.1944 64 bit (AMD64)]",
+  "versions": {
+    "streamlit": "1.60.0",
+    "pandas": "3.0.5",
+    "numpy": "2.5.1",
+    "scikit-learn": "1.9.0",
+    "matplotlib": "3.11.1",
+    "joblib": "1.5.3",
+    "pytest": "9.1.1"
+  }
+}
